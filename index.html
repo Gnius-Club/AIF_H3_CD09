@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciudadanía Digital 9: Cobre</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+        <h1><span class="book-icon">🧑‍💻</span> <strong>Ciudadanía Digital Misión 9:Cobre</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">👁️</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+                <li><a href="#activity-4">4</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" (ANTES ACTIVITY-0) -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Sesión Gnius</h2>
+                <p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para el facilitador.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos:</strong>
+                                    <ul>
+                                        <li>Diseñar, ejecutar y evaluar un proyecto digital que aborde una problemática real desde una perspectiva ética, colaborativa y transformadora.</li>
+                                        <li>Planear, ejecutar y evaluar el impacto del proyecto.</li>
+                                        <li>Reflexionar sobre el rol asumido como ciudadanos digitales activos y responsables.</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">Recuerdo Relámpago</strong></li>
+                                        <li><strong class="tactic-highlight">Conexión Ada</strong></li>
+                                        <li><strong class="tactic-highlight">Challenge Express</strong></li>
+                                        <li><strong class="tactic-highlight">Ticket de Salida/Tweet de Aprendizaje</strong></li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>Guion para un "Pitch Final" de 90 segundos estructurado en 4 componentes: Problema, Solución, Impacto y Petición.</li>
+                                        <li>"Manifiesto del Ciudadano Digital" personal en formato de tweet, resumiendo el compromiso de acción.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li>Proyector o pantalla interactiva.</li>
+                                        <li>Conexión a internet estable.</li>
+                                        <li>Chat de "Ada" activo y funcionando.</li>
+                                        <li>Presentación de diapositivas.</li>
+                                    </ul>
+                                    <strong>Preparación Previa para ESTA Sesión:</strong>
+                                    <ol>
+                                        <li><strong>Revisión de Misión (Interna):</strong>
+                                            <ul>
+                                                <li>Verificar conexión a internet.</li>
+                                                <li>Asegurar disponibilidad y carga de los dispositivos físicos (ej. tabletas, ordenadores).</li>
+                                                <li>Tener la presentación de diapositivas lista y en orden.</li>
+                                                <li>Probar el chat "Ada" para asegurar su operatividad.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Familiarización:</strong> Revisar el flujo de la sesión, los diálogos sugeridos y los tiempos de cada actividad.</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: Recuerdo Relámpago ⏰ 5 minutos</h2>
+                <p>Activar el pensamiento analítico al diferenciar entre el prototipo y la estrategia que lo respalda.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Recuerdo Relámpago ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 2. Recuerdo Relámpago: ¿Cuál sobra?</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Vamos a empezar con una prueba de enfoque. La misión pasada fue sobre investigar y prototipar. En pantalla tienen cuatro elementos. Tres son componentes de un prototipo de ALTO impacto, uno es simplemente una característica. Los elementos son:1. Conexión con la Investigación, 2. Diseño Atractivo, 3. Llamado a la Acción Claro, 4. Solución a un Problema Real.¿Cuál es la razón si buscamos el impacto estratégico por encima de todo?”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Recuerdo Relámpago ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 3. Conexión con la nueva misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Exacto, el infiltrado es 'Diseño Atractivo'. Es importante, pero un prototipo feo que resuelve un problema real es infinitamente más valioso que uno hermoso que no sirve para nada. En la misión pasada, construyeron la herramienta. Hoy, se convierten en los voceros, los estrategas de comunicación. Hoy no construimos, hoy convencemos. Bienvenidos al pitch final."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: Conexión Ada ⏰ 20 minutos</h2>
+                <p>Fomentar una interacción autónoma y reflexiva con la plataforma, siguiendo el protocolo de comunicación.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Conexión Ada ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 4. Conexión Ada: Misión Cobre.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Conéctense. Inicien saludando a Ada. La clave final de este proyecto es:Misión Cobre. 🏆 Ada los va a entrenar para el lanzamiento final. Les enseñará a estructurar una presentación de alto impacto, a definir métricas de éxito y a reflexionar sobre su propio rol como líderes. Esta es su última sesión de consultoría.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Conexión Ada ⏰ 19 minutos</h3>
+                            <p>Revisar diapositiva 5. Temporizador 20 min.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                <h2>⚡ Actividad 3: Challenge Express ⏰ 10 minutos</h2>
+                <p>Presentar el reto final: un pitch de alto riesgo para conseguir apoyo para su proyecto.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Challenge Express ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 6. Challenge Express: El Demo Day - Pitch ante el Panel de Inversión Social.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Bienvenidos al 'Demo Day'. Han investigado, han prototipado. Ahora, deben conseguir los recursos para que su proyecto se haga realidad. Imaginen que esta sala es un panel de inversores sociales, líderes de ONGs y filántropos. Solo tienen una oportunidad para convencerlos de que su proyecto merece apoyo.<br>Su misión: preparar y ejecutar un pitch de 90 segundos que no solo explique su solución, sino que inspire al panel a actuar.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Challenge Express ⏰ 5 minutos</h3>
+                            <p>Revisar diapositiva 7. Acción: Arquitectura del Pitch Final.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“En sus equipos, tienen 5 minutos para construir la arquitectura de su pitch. Debe tener 4 componentes clave. Utilicen una hoja para escribir los puntos de cada sección: <br>
+                                 <ol>
+                                    <li>El Problema (El Gancho, 15s): Empiecen con el dato o la historia más impactante de su investigación para captar la atención.</li> 
+                                    <li>La Solución (El Prototipo, 30s): Muestren su prototipo y expliquen cómo ataca directamente el problema. Sean visuales y directos.</li> 
+                                    <li>El Impacto (La Métrica, 15s): ¿Cómo medirán el éxito? No digan 'ayudar a la gente'. Den una métrica clara. (Ej: 'Nuestro objetivo es reducir los reportes de ciberacoso en un 25% en 6 meses').</li> 
+                                    <li>La Petición (El 'Ask', 15s): ¿Qué necesitan del panel? (Ej: 'Buscamos mentores en ciberseguridad para escalar nuestro kit de herramientas', 'Necesitamos apoyo para difundir nuestra campaña en las redes de la escuela').</li> 
+                                 </ol>
+                                 Escriban su guion.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Challenge Express ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 8. Acción: La Ronda de Pitches.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Es hora de la verdad. Cada equipo tiene 90 segundos, ni uno más, para presentar su pitch. El resto de nosotros actuará como el panel. Al final de cada pitch, el panel levantará la mano si, basado en la presentación, 'invertiría' en el proyecto. No hay feedback verbal, solo la decisión. Sean claros, apasionados y estratégicos."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-4">
+                <h2>⚡ Actividad 4: Ticket de Salida/Tweet de Aprendizaje ⏰ 5 minutos</h2>
+                <p>Destilar todo el aprendizaje del proyecto integrador en un manifiesto personal de ciudadanía activa.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 10. Ticket de Salida: Manifiesto del Ciudadano Digital.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Para concluir este viaje, vamos a forjar un manifiesto personal. Redacten un tweet que no resuma la clase, sino su compromiso final como ciudadanos digitales que no solo observan, sino que actúan. <br> 📣Ejemplo del maestro: Mi ciudadanía digital no es pasiva. Es un compromiso de analizar los sistemas, diseñar soluciones informadas y comunicar mi visión con valor. No espero el cambio, lo construyo. #CiudadanoArquitecto <br> Ahora ustedes.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 11. Puesta en común.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Compartan su manifiesto con un compañero. Escuchen su compromiso. Reconozcan el camino que han hecho juntos".</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Ticket de Salida/Tweet de Aprendizaje ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 12. Cierre de Misión y del Ciclo.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Hoy no solo presentaron un proyecto, demostraron que tienen las herramientas para ser líderes en la era digital. Han probado su capacidad para investigar, diseñar y comunicar. El mundo necesita arquitectos de soluciones, y ustedes han demostrado serlo. Misión final completada. Con honores. ✅"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
